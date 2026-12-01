@@ -1,4 +1,6 @@
 trade_date,symbol,ban_status,reason,source,consecutive_days_in_ban
+2026-12-01,APLAPOLLO,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,4
+2026-12-01,MANAPPURAM,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,6
 2026-11-30,APLAPOLLO,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,3
 2026-11-30,MANAPPURAM,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,5
 2026-11-27,APLAPOLLO,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,2
