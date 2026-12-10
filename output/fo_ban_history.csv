@@ -1,4 +1,8 @@
 trade_date,symbol,ban_status,reason,source,consecutive_days_in_ban
+2026-12-10,AMBUJACEM,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,12
+2026-12-10,APLAPOLLO,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,10
+2026-12-10,KAYNES,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,24
+2026-12-10,MANAPPURAM,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,8
 2026-12-09,AMBUJACEM,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,11
 2026-12-09,APLAPOLLO,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,9
 2026-12-09,KAYNES,IN_BAN,Exceeded 95% Market Wide Position Limit (MWPL),NSE_FO_SECBAN,23
